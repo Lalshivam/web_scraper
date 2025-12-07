@@ -101,8 +101,8 @@ curl -X POST http://localhost:8000/scrape \
 
 The following URLs were used for testing and validation:
 
-### 1. Wikipedia (Static Content)
-**URL:** https://en.wikipedia.org/wiki/Artificial_intelligence
+### 1. MDN DOCS (Static Content)
+**URL:** [https://en.wikipedia.org/wiki/Artificial_intelligence](https://developer.mozilla.org/en-US/)
 
 **Purpose:** Tests static HTML parsing with rich content including headings, sections, links, images, and tables. Good baseline for semantic HTML structure.
 
@@ -119,7 +119,6 @@ The following URLs were used for testing and validation:
 ### Additional Test URLs
 
 - **Dev.to:** https://dev.to/t/javascript - Tests infinite scroll
-- **MDN Docs:** https://developer.mozilla.org/en-US/docs/Web/JavaScript - Static technical documentation
 - **Next.js Docs:** https://nextjs.org/docs - JS-rendered documentation with navigation
 
 ## Architecture
